@@ -1,0 +1,2 @@
+Warning: KiotaBuilder OpenAPI warning: #/components/schemas/WeatherForecast/properties/temperatureC - The format int32 is not supported by Kiota for the type Integer, String and the string type will be used.
+Warning: KiotaBuilder OpenAPI warning: #/components/schemas/WeatherForecast/properties/temperatureF - The format int32 is not supported by Kiota for the type Integer, String and the string type will be used.
